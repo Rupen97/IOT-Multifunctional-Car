@@ -1,0 +1,249 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+
+  /* Special layout to center the Stop button */
+  #stopButton {
+    grid-column: span 3;
+  }
+  
+
+
+.container {
+    background: #e5e5e5;
+    border-radius: 30px;
+    margin-top: -50px;
+    height: 820px;
+    width: 350px;
+}
+
+
+
+span.label {
+    font-size: 12px;
+    color: #4f5c4f;
+}
+
+
+
+/*icon circle*/
+div.grey-bg {
+    background: hsl(0, 0%, 85%);
+    border-radius: 50%;
+}
+
+/*arrow controls*/ /*inner icons */
+i.home-icon {
+    font-size: 24px;
+    color: #a1a1a1;
+}
+
+
+/*arrow control*/
+i.control-icon {
+    font-size: 20px;
+    color: #2e2e2e;
+}
+
+
+
+
+i.right {
+    right: 30px; /* Move right further */
+    top: 50%;    /* Keep it vertically centered */
+    transform: translateY(-50%);
+}
+
+i.bottom {
+    transform: rotate(90deg) translate(100px); /* Move further down */
+}
+
+i.left {
+    transform: rotate(180deg) translate(100px); /* Move further to the left */
+}
+
+i.top {
+    transform: rotate(270deg) translate(100vh); /* Move further up */
+}
+
+
+.mt-5 {
+    margin-top: 250px !important; /* Adjust the value to your preference */
+}
+button i {
+    font-size: 30px; /* Increase icon size */
+    padding: 15px;   /* Ensure proper padding around the icon */
+}
+
+
+/*Overallcircles*/
+div.circle {
+    border: 1px solid #c2c1c1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+button:active {
+    transform: scale(1); /* Return to normal size on click */
+}
+
+button.position-absolute {
+    position: absolute;
+    font-size: 24px;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+/* Container for the circle and buttons */
+.circle.ok-inner {
+    position: relative; /* Important: Makes the circle a reference point for absolute positioning */
+    width: 300px;  /* You can adjust these values */
+    height: 300px; 
+    border-radius: 50%;
+    background-color: #e5e5e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Control Button Style */
+button.position-absolute {
+    font-size: 24px;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+    background-color: #e5e5e5;
+    border-color: #d9d9d9;
+}
+
+/* Hover effect for buttons */
+
+/* Positioning the buttons using absolute values */
+button.right {
+    right: 30px;   /* Move the button further right */
+    top: 50%;      /* Vertically center */
+    transform: translateY(-50%); /* Adjust to center vertically */
+}
+
+button.bottom {
+    bottom: 70px;  /* Move the button further down */
+    left: 50%;     /* Horizontally center */
+    transform: translateX(-50%); /* Adjust to center horizontally */
+}
+
+button.left {
+    left: 30px;    /* Move the button further left */
+    top: 50%;      /* Vertically center */
+    transform: translateY(-50%); /* Adjust to center vertically */
+}
+
+button.top {
+    top: 90px;     /* Move the button further up */
+    left: 50%;     /* Horizontally center */
+    transform: translateX(-50%); /* Adjust to center horizontally */
+}
+
+/* Edit the Stop Button style */
+button#stopButton {
+    background-color: #f44336; /* Change background color to red */
+    border: none;
+    border-radius: 50%;
+    width: 80px;  /* Increase the size of the Stop button */
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button#stopButton:hover {
+    background-color: #e53935; /* Darker red on hover */
+    transform: scale(1.1); /* Make the button slightly larger on hover */
+}
+
+button#stopButton:active {
+    transform: scale(1); /* Return to normal size when clicked */
+}
+
+/* Icon size adjustment inside the Stop button */
+button#stopButton i {
+    font-size: 40px;  /* Increase the icon size */
+    color: white;
+}
+
+.custom-button {
+    padding-top: 10px; /* Adjust as needed */
+    padding-bottom: 10px;
+    margin-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+    gap: 10px; /* Controls space between icon and label */
+    background-color:#c2c1c1;
+    border-radius: 10px;
+    border-color: #8e8e8e;
+}
+
+/* For Start Line Following button container */
+.d-flex > .rounded-bg:first-child {
+    border-radius: 20px;
+    background-color: #c2c1c1;  /* Green background */
+    border-color: #c2c1c1;
+}
+
+/* For Stop Line Following button container */
+.d-flex > .rounded-bg:last-child {
+    border-radius: 20px;
+    background-color: #c2c1c1;  /* Orange background */
+    border-color: #c2c1c1;
+}
+
+h1 {
+    font-size: 22px;
+    padding-top: 30px;
+    padding-bottom:40px;
+}
+
+h2 {
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+h4 {
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-bottom: 60px;
+}
+
+.slider-container {
+    margin-top: 20px; /* Add space above the slider */
+    text-align: center; /* Center align the slider and label */
+}
+
+#speedSlider {
+    width: 80%; /* Adjust width as needed */
+    margin: 10px auto; /* Add some spacing around the slider */
+}
+
+.slider-label {
+    display: block; /* Move the label below the slider */
+    margin-top: 5px;
+    font-size: 16px;
+    color: #555;
+}

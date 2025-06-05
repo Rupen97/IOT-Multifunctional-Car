@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Control</title>
+  
+  <!-- Including the MQTT JavaScript library for communication -->
+  <script src="https://cdn.jsdelivr.net/npm/mqtt/dist/mqtt.min.js"></script>
+  
+  <!-- Linking external CSS for additional styles -->
+  <link rel=" stylesheet" href="remoteConrol.html">
+  <link rel="stylesheet" href="lineFollow.html">
+  <link rel="stylesheet" href="mazeSolving.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to CallOfDevOps</h1>
+    <h2>Multifunctional Car</h2>
+    <h4>Select Mode:</h4>
+
+    <!-- Remote Control -->
+    <a href="/remoteControl.html">
+        <button onclick="setMode('remote')" class="custom-button">
+            <i class="fas fa-gamepad home-icon"></i>
+            <span class="label">Remote Control Mode</span>
+        </button>
+    </a>
+
+    <!-- Lines Following -->
+    <a href="/lineFollow.html">
+        <button onclick="setMode('line')" class="custom-button">
+            <i class="fas fa-road home-icon"></i>
+            <span class="label">Line Following Mode</span>
+        </button>
+    </a>
+
+
+
+    <div class="slider-container">
+      <input type="range" id="speedSlider" min="0" max="255" step="1" value="100">
+      <label for="speedSlider" class="slider-label">Speed</label>
+  </div>
+
+</div>
+
+
+</body>
+</html>
