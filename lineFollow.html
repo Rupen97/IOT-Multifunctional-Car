@@ -3,51 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Line Following</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#f2f5f7">
+  <title>Line Following — Drive Console</title>
+  <link rel="stylesheet" href="Style.css">
 </head>
-
-    <body>
-    
-    <!--Back button-->
-    <div class="container">
-        <a href="/index.html" class="text-decoration-none">
-            <button class="btn d-flex align-items-center px-1 py-3">
-                <i class="fas fa-chevron-left me-2"></i>
-                <span>Choose mode</span>
-            </button>
-        </a>
-
-        <!-- Icon -->
-        <div class="d-flex flex-column align-items-center">
-        <div class="d-flex flex-row grey-bg justify-content-center align-items-center">
-            <i class="fas fa-road p-3 home-icon"></i>
-        </div>
-        </div>
-        <h3 class="text-center my-3 mb-5">Line Following</h3>
-
-
-    
-
-        <div class="d-flex flex-column mt-4 justify-content-between px-2">
-            <button onclick="startLineFollowing()" class="d-flex flex-row align-items-center justify-content-center rounded-bg py-3 px-6 mb-5 mt-4">
-                <div class="d-flex flex-row grey-bg justify-content-center align-items-center">
-                    <i class="fas fa-road p-3 home-icon"></i>
-                </div>
-                <span class="label py-3 ms-3">Start Line Following</span>
-            </button>
-        
-            <!-- Stop Line Following -->
-            <button onclick="stopLineFollowing()" class="d-flex flex-row align-items-center justify-content-center rounded-bg py-3 px-6 mb-3 mt-4">
-                <div class="d-flex flex-row grey-bg justify-content-center align-items-center">
-                    <i class="fas fa-stop p-3 home-icon"></i>
-                </div>
-                <span class="label py-3 ms-3">Stop Line Following</span>
-            </button>
-        </div>    
-    </div>
-    <script src="script.js"></script>  
-    </body>
+<body>
+  <main class="shell mode-shell">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">D</span><span>DRIVE<span class="brand-light"> / CONSOLE</span></span></a><a class="back-link" href="index.html"><span aria-hidden="true">←</span> All modes</a></header>
+    <section class="mode-hero"><p class="eyebrow">DRIVE MODE <span class="eyebrow-line"></span> 02</p><h1>Line <span>following.</span></h1><p class="hero-copy">Let the car navigate a marked route autonomously.</p></section>
+    <section class="automation-panel"><div class="automation-visual" aria-hidden="true"><span class="track track-one"></span><span class="track track-two"></span><span class="track track-three"></span><span class="vehicle-marker">D</span></div><div class="automation-copy"><p class="eyebrow">AUTONOMOUS NAVIGATION</p><h2>Stay on track.</h2><p>Place the car on a clear line-marked surface before starting the run.</p><div class="button-row"><button class="action-button action-start" type="button" onclick="startLineFollowing()"><span aria-hidden="true">▶</span> Start run</button><button class="action-button action-stop" type="button" onclick="stopLineFollowing()"><span aria-hidden="true">■</span> Stop</button></div></div></section>
+    <div class="safety-note page-note"><span class="safety-mark" aria-hidden="true">!</span><span>Keep the route clear and supervise the vehicle while it runs.</span></div>
+    <footer class="footer"><span>DRIVE CONSOLE</span><span>Autonomous control</span></footer>
+  </main>
+</body>
 </html>
