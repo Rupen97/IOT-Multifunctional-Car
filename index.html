@@ -3,50 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Car Control</title>
-  
-  <!-- Including the MQTT JavaScript library for communication -->
-  <script src="https://cdn.jsdelivr.net/npm/mqtt/dist/mqtt.min.js"></script>
-  
-  <!-- Linking external CSS for additional styles -->
-  <link rel=" stylesheet" href="remoteConrol.html">
-  <link rel="stylesheet" href="lineFollow.html">
-  <link rel="stylesheet" href="mazeSolving.html">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#f2f5f7">
+  <meta name="description" content="Control modes and speed for your multifunctional car.">
+  <title>Drive Console — Multifunctional Car</title>
+  <link rel="stylesheet" href="Style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Welcome to CallOfDevOps</h1>
-    <h2>Multifunctional Car</h2>
-    <h4>Select Mode:</h4>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Drive Console home"><span class="brand-mark" aria-hidden="true">D</span><span>DRIVE<span class="brand-light"> / CONSOLE</span></span></a>
+      <div class="connection"><span class="connection-dot" aria-hidden="true"></span><span>CONTROL PANEL</span></div>
+    </header>
 
-    <!-- Remote Control -->
-    <a href="/remoteControl.html">
-        <button onclick="setMode('remote')" class="custom-button">
-            <i class="fas fa-gamepad home-icon"></i>
-            <span class="label">Remote Control Mode</span>
-        </button>
-    </a>
+    <section class="hero">
+      <p class="eyebrow">MULTIFUNCTIONAL CAR <span class="eyebrow-line"></span> CONTROL SYSTEM</p>
+      <h1>Ready when <span>you are.</span></h1>
+      <p class="hero-copy">Choose a driving mode and fine-tune your speed.</p>
+    </section>
 
-    <!-- Lines Following -->
-    <a href="/lineFollow.html">
-        <button onclick="setMode('line')" class="custom-button">
-            <i class="fas fa-road home-icon"></i>
-            <span class="label">Line Following Mode</span>
-        </button>
-    </a>
+    <section class="section-block" aria-labelledby="modes-title">
+      <div class="section-heading"><div><p class="eyebrow">DRIVE MODES</p><h2 id="modes-title">Select a mode</h2></div><span class="section-note">03 AVAILABLE</span></div>
+      <div class="mode-grid">
+        <a class="mode-card" href="remoteControl.html">
+          <span class="mode-icon" aria-hidden="true"><span class="steering">⌘</span></span>
+          <span class="mode-card-copy"><span class="mode-name">Remote control</span><span class="mode-description">Drive manually in any direction</span></span>
+          <span class="mode-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mode-card" href="lineFollow.html">
+          <span class="mode-icon" aria-hidden="true"><span class="road-mark">↕</span></span>
+          <span class="mode-card-copy"><span class="mode-name">Line following</span><span class="mode-description">Let the car follow a marked path</span></span>
+          <span class="mode-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mode-card" href="mazeSolver.html">
+          <span class="mode-icon" aria-hidden="true"><span class="maze-mark">⌗</span></span>
+          <span class="mode-card-copy"><span class="mode-name">Maze solver</span><span class="mode-description">Navigate a course autonomously</span></span>
+          <span class="mode-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
 
-
-
-    <div class="slider-container">
-      <input type="range" id="speedSlider" min="0" max="255" step="1" value="100">
-      <label for="speedSlider" class="slider-label">Speed</label>
-  </div>
-
-</div>
-
-
+    <section class="speed-panel" aria-labelledby="speed-title">
+      <div class="speed-copy"><p class="eyebrow">VEHICLE SETTINGS</p><h2 id="speed-title">Drive speed</h2><p>Adjust the motor output to suit the course.</p></div>
+      <div class="speed-control"><div class="speed-value"><span>POWER</span><strong>100</strong><span class="speed-unit">/ 255</span></div><label class="sr-only" for="speedSlider">Drive speed</label><input type="range" id="speedSlider" min="0" max="255" step="1" value="100"><div class="range-labels"><span>LOW</span><span>MAX</span></div></div>
+    </section>
+    <footer class="footer"><span>DRIVE CONSOLE</span><span>Keep a clear path before driving.</span></footer>
+  </main>
 </body>
 </html>
